@@ -1,6 +1,6 @@
-# Sample Superstore Sales Analysis
+#  Superstore Sales Analysis
 
-A SQL-based data analysis project using the **Sample Superstore dataset** to analyze sales performance, profitability, customer segments, product categories, and regional business performance.
+A SQL-based data analysis project using the ** Superstore dataset** to analyze sales performance, profitability, customer segments, product categories, and regional business performance.
 
 ## Project Overview
 
@@ -21,7 +21,7 @@ The analysis focuses on identifying sales trends, evaluating profitability, unde
 
 ## Dataset
 
-The **Sample Superstore** dataset contains retail transaction information, including:
+The **Superstore** dataset contains retail transaction information, including:
 
 * Order details
 * Customer information
